@@ -8,7 +8,7 @@ window.tinta = (hex) => {
 // Carga el motor 3D una sola vez, cuando hace falta
 window.cargar3D = () => (window.promesa3D ||= new Promise((ok, mal) => {
   if (window.Tenis3D) return ok(Tenis3D);
-  const s = document.createElement("script"); s.src = "js/tenis3d.js?v=1798005195"; s.onload = () => ok(Tenis3D); s.onerror = mal; document.head.append(s);
+  const s = document.createElement("script"); s.src = "js/tenis3d.js?v=1798298444"; s.onload = () => ok(Tenis3D); s.onerror = mal; document.head.append(s);
 }));
 // Un solo visor para toda la tienda: al pasar de una página a otra no se vuelve a crear nada
 const nitidezGuardada = () => { try { return +sessionStorage.getItem("tenis_nitidez"); } catch { return 0; } };
